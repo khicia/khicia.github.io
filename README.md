@@ -9,8 +9,9 @@ fragments under `sections/`:
 - `sections/experience.html` contains leadership and extracurricular entries.
 
 `js/sections.js` inserts the fragments into the page. Projects are presented
-as a horizontal bento-card carousel with arrows and indicators; each project’s
-full details open in a side drawer.
+as a horizontal bento-card carousel with website previews, aligned titles and
+technology stacks, arrows, and indicators. Each project’s full details open in
+a side drawer.
 
 Run the site through a local web server when developing, since browsers do not allow
 `fetch()` to load these files from a `file://` URL. GitHub Pages serves the
