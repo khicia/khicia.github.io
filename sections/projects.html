@@ -1,7 +1,13 @@
 <div class="projects-carousel" data-project-carousel role="group" aria-roledescription="carousel"
     aria-label="Projects">
-    <div class="project-preview">
-        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Project 1 of 7">
+     <div class="projects-carousel-controls">
+         <button class="btn-secondary carousel-arrow" type="button" data-project-previous
+             aria-label="Scroll to previous projects" aria-controls="project-carousel-track">←</button>
+         <button class="btn-secondary carousel-arrow" type="button" data-project-next
+             aria-label="Scroll to next projects" aria-controls="project-carousel-track">→</button>
+     </div>
+     <div class="project-preview" id="project-carousel-track" role="group" aria-label="Project cards" tabindex="0">
+         <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Kasandigan-Hub">
             <h3 class="project-preview-title">Kasandigan-Hub</h3>
             <div class="skill-chips project-technologies" role="group" aria-label="Technologies used">
                 <span class="skill-badge">PHP</span>
@@ -28,7 +34,7 @@
             </template>
         </article>
 
-        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Project 2 of 7" hidden>
+        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Explore Canada">
             <h3 class="project-preview-title">Explore Canada</h3>
             <div class="skill-chips project-technologies" role="group" aria-label="Technologies used">
                 <span class="skill-badge">PHP</span>
@@ -52,7 +58,7 @@
             </template>
         </article>
 
-        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Project 3 of 7" hidden>
+        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Kindr App">
             <h3 class="project-preview-title">Kindr App</h3>
             <div class="skill-chips project-technologies" role="group" aria-label="Technologies used">
                 <span class="skill-badge">PHP</span>
@@ -77,7 +83,7 @@
             </template>
         </article>
 
-        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Project 4 of 7" hidden>
+        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="ProjectEl">
             <h3 class="project-preview-title">ProjectEl</h3>
             <div class="skill-chips project-technologies" role="group" aria-label="Technologies used">
                 <span class="skill-badge">JavaScript</span>
@@ -100,7 +106,7 @@
             </template>
         </article>
 
-        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Project 5 of 7" hidden>
+        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Disney">
             <h3 class="project-preview-title">Disney</h3>
             <button class="btn-primary project-details-trigger" type="button" data-project-open>View details</button>
             <template class="project-details">
@@ -113,7 +119,7 @@
             </template>
         </article>
 
-        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Project 6 of 7" hidden>
+        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="InTIRE Mobile Application">
             <h3 class="project-preview-title">InTIRE Mobile Application</h3>
             <div class="skill-chips project-technologies" role="group" aria-label="Technologies used">
                 <span class="skill-badge">Kotlin</span>
@@ -142,7 +148,7 @@
             </template>
         </article>
 
-        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="Project 7 of 7" hidden>
+        <article class="project-slide" role="group" aria-roledescription="slide" aria-label="InTIRE Website">
             <h3 class="project-preview-title">InTIRE Website</h3>
             <div class="skill-chips project-technologies" role="group" aria-label="Technologies used">
                 <span class="skill-badge">Next.js</span>
@@ -166,15 +172,6 @@
             </template>
         </article>
     </div>
-
-    <div class="projects-carousel-controls">
-        <button class="btn-secondary carousel-arrow" type="button" data-project-previous
-            aria-label="Previous project">← Previous</button>
-        <span class="carousel-position" data-project-position aria-live="polite">1 / 7</span>
-        <button class="btn-secondary carousel-arrow" type="button" data-project-next
-            aria-label="Next project">Next →</button>
-    </div>
-    <div class="carousel-pagination" data-project-pagination role="group" aria-label="Choose a project"></div>
 
     <dialog class="project-drawer" data-project-drawer aria-labelledby="project-drawer-title">
         <div class="project-drawer-inner">
