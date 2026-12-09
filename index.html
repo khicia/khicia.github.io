@@ -18,7 +18,7 @@
 <body>
     <header class="site-header">
         <a class="brand" href="#home" aria-label="Akhicia portfolio home"><span
-                class="brand-mark">A.</span><span>AKHICIA <small>PORTFOLIO</small></span></a>
+                class="brand-mark">A</span><span>AKHICIA <small>PORTFOLIO</small></span></a>
         <nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a
                 href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a
                 href="#projects">Projects</a></nav>
@@ -38,7 +38,7 @@
                 <div class="hero-badge">Available for Opportunities</div>
                 <h1 class="hero-name">Akhicia Mae C. Torreliza</h1>
                 <p class="hero-headline">Mata sa langit, Paa sa Lupa</p>
-                <p class="hero-tagline">"Salonpas sa Likod"</p>
+                <p class="hero-tagline">"Tugon: Looking for internship po"</p>
 
 
 
@@ -119,30 +119,7 @@
                 <div class="card-tag">Experience & Governance</div>
                 <h2 class="card-title">Leadership & Extracurriculars</h2>
                 <div class="leadership-grid">
-                    <div class="leadership-item featured-role">
-                        <div class="role-badge">AY 2025–2026</div>
-                        <h3>PUP STC Computer Society</h3>
-                        <p class="role-title">President</p>
-                        <p>Previously served as Board of Director, Secretary, Documentation Head, PRO, and Design
-                            Overseer.</p>
-                    </div>
-
-                    <div class="leadership-item">
-                        <div class="role-badge">Cultural & Arts</div>
-                        <h3>Bagong Himig Batangan</h3>
-                        <p class="role-title">Secretary, Assistant Secretary & Treasurer</p>
-                        <p>Managed administrative records, financial allocations, and organizational correspondence.</p>
-                    </div>
-
-
-
-                    <div class="leadership-item">
-                        <div class="role-badge">Community & Tech</div>
-                        <h3>ISKOnnovators & NSTP</h3>
-                        <p class="role-title">Events & Logistics Committee Member</p>
-                        <p>Assisted in planning and executing student tech workshops, competitions, and creative
-                            designs.</p>
-                    </div>
+                    <template data-include="sections/experience.html"></template>
                 </div>
             </div>
 
@@ -205,71 +182,8 @@
                 <h2 class="card-title">Projects & Achievements</h2>
 
                 <div class="projects-grid">
-                    <div class="project-item featured-project">
-                        <div class="project-header">
-                            <span class="project-badge">Featured Capstone</span>
-                            <span class="project-tech">YOLOv8 • CNN • Computer Vision</span>
-                        </div>
-
-                        <h3>inTIRE</h3>
-
-                        <p>A mobile-based tire defect inspection system leveraging computer vision models for real-time
-                            flaw analysis.</p>
-                        <div class="project-links">
-                            <a href="#" class="project-link">View Repository ↗</a>
-                        </div>
-                    </div>
-
-
-
-                    <div class="project-item">
-
-                        <div class="project-header">
-
-                            <span class="project-badge">Community Project</span>
-
-                            <span class="project-tech">Web & Mobile Dev</span>
-
-                        </div>
-
-                        <h3>Kasandigan Youth</h3>
-
-                        <p>An initiative platform dedicated to youth empowerment, event coordination, and community
-                            involvement.</p>
-
-                        <div class="project-links">
-
-                            <a href="#" class="project-link">View Repository ↗</a>
-
-                        </div>
-
-                    </div>
-
-
-
-                    <div class="project-item">
-
-                        <div class="project-header">
-
-                            <span class="project-badge">Recognitions</span>
-
-                        </div>
-
-                        <h3>Hackathons & Leadership</h3>
-
-                        <ul class="achievements-list">
-
-                            <li><strong>HACK THE FUTURE:</strong> Smart Batangas Province Hackathon Participant</li>
-
-                            <li><strong>BAGANI Fellowship:</strong> Youth leadership development program applicant
-                                (DAP)</li>
-
-                            <li><strong>Campus DEVCON Summit:</strong> Official Certificate of Recognition</li>
-
-                        </ul>
-
-                    </div>
-
+                    <template data-include="sections/projects.html"></template>
+                    <template data-include="sections/achievements.html"></template>
                 </div>
 
             </div>
@@ -317,7 +231,7 @@
 
     </div>
 
-
+    <script src="js/sections.js" defer></script>
 
     <script>
         function setTheme(theme) {
