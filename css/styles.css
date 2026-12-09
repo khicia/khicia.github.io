@@ -99,24 +99,24 @@ p,li { color:var(--muted); font-size:.91rem; line-height:1.75; }
 .projects-carousel-controls { display:flex; justify-content:flex-end; gap:9px; margin-bottom:12px; }
 .carousel-arrow { width:44px; height:44px; min-height:44px; padding:0; font-size:1.25rem; }
 .carousel-arrow:disabled { opacity:.4; cursor:not-allowed; transform:none; }
-.project-preview { display:grid; grid-auto-flow:column; grid-auto-columns:340px; grid-template-rows:minmax(0,1fr); gap:14px; min-width:0; overflow-x:auto; padding:8px 8px 18px; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-color:var(--border-strong) transparent; scrollbar-width:thin; }
-.project-slide { position:relative; isolation:isolate; min-width:0; height:430px; overflow:hidden; border:1px solid var(--border); border-radius:var(--radius); background:var(--surface); box-shadow:var(--shadow); scroll-snap-align:center; scroll-snap-stop:always; transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease; }
-.project-slide::before { position:absolute; z-index:1; inset:0; content:''; background:radial-gradient(ellipse at 18% 8%,rgba(76,131,245,.34),transparent 52%),linear-gradient(180deg,rgba(7,19,45,.08) 0%,rgba(14,48,105,.48) 38%,rgba(7,18,42,.96) 100%); pointer-events:none; transition:opacity .28s ease; }
-.project-slide:hover { transform:translateY(-5px); border-color:var(--border-strong); box-shadow:0 28px 60px rgba(0,0,0,.24),0 0 24px rgba(76,131,245,.18); }
-.project-slide:hover::before { opacity:.84; }
+.project-preview { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,360px); grid-template-rows:minmax(0,1fr); gap:18px; min-width:0; overflow-x:auto; padding:10px 8px 20px; scroll-snap-type:x mandatory; scroll-behavior:smooth; scrollbar-width:none; }
+.project-preview::-webkit-scrollbar { display:none; }
+.project-slide { position:relative; isolation:isolate; min-width:0; height:440px; overflow:hidden; border:1px solid rgba(255,255,255,.14); border-radius:26px; background:#0b1220; box-shadow:0 18px 44px rgba(0,0,0,.2); scroll-snap-align:center; scroll-snap-stop:always; transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease; }
+.project-slide::before { position:absolute; z-index:1; inset:0; content:''; background:radial-gradient(ellipse at 14% 8%,rgba(76,131,245,.24),transparent 48%),linear-gradient(180deg,rgba(6,13,28,.02) 0%,rgba(6,13,28,.04) 44%,rgba(6,13,28,.42) 68%,rgba(6,13,28,.88) 100%); pointer-events:none; }
+.project-slide:hover { transform:translateY(-4px); border-color:rgba(147,188,255,.55); box-shadow:0 26px 54px rgba(0,0,0,.28),0 0 22px rgba(76,131,245,.15); }
 .project-website-preview { position:absolute; z-index:0; inset:0; width:100%; height:100%; overflow:hidden; border:0; border-radius:inherit; background:linear-gradient(135deg,var(--accent-soft),var(--surface)); }
 .preview-browser-bar { display:flex; align-items:center; gap:8px; width:100%; height:25px; padding:0 9px; background:var(--surface-raised); border-bottom:1px solid var(--border); }
 .preview-browser-dots { flex:none; color:var(--accent); font-size:.48rem; letter-spacing:1px; white-space:nowrap; }
 .preview-address { min-width:0; overflow:hidden; color:var(--muted); font-size:.58rem; text-align:left; text-overflow:ellipsis; white-space:nowrap; }
 .project-website-preview iframe { display:block; width:100%; height:100%; border:0; background:var(--surface); pointer-events:none; transition:transform .4s ease; }
 .project-slide:hover .project-website-preview iframe { transform:scale(1.045); }
-.project-preview-placeholder { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:9px; color:var(--muted); font-size:.7rem; }
+.project-preview-placeholder { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:9px; color:var(--muted); font-size:.7rem; background:radial-gradient(circle at 50% 42%,rgba(76,131,245,.24),transparent 30%),linear-gradient(145deg,#121c31,#080e1a); }
 .project-preview-placeholder .preview-browser-bar { flex:none; }
 .preview-placeholder-mark { color:var(--accent); font:800 1.2rem 'Manrope',sans-serif; letter-spacing:.08em; }
 .preview-placeholder-wheel { width:48px; height:48px; border:6px solid var(--accent); border-radius:50%; box-shadow:inset 0 0 0 6px var(--surface),inset 0 0 0 8px var(--border-strong); }
 .preview-placeholder-content { display:flex; flex:1; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:var(--muted-strong); font-size:.7rem; }
 .preview-placeholder-content span:first-child { color:var(--accent); font:800 1.2rem 'Manrope',sans-serif; letter-spacing:.08em; }
-.project-card-content { position:relative; z-index:2; display:flex; height:100%; flex-direction:column; align-items:center; gap:8px; padding:190px 20px 20px; }
+.project-card-content { position:absolute; z-index:2; inset:auto 14px 14px; display:flex; height:252px; flex-direction:column; align-items:center; gap:8px; padding:15px; border:1px solid rgba(255,255,255,.17); border-radius:20px; background:linear-gradient(145deg,rgba(13,25,48,.84),rgba(7,15,31,.92)); box-shadow:0 12px 30px rgba(0,0,0,.24); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); }
 .project-preview-title { display:flex; width:100%; min-height:58px; align-items:center; justify-content:center; margin:0; color:#f1f5fc; font:800 clamp(1.4rem,3vw,1.9rem)/1.2 'Manrope',sans-serif; letter-spacing:-.045em; overflow-wrap:anywhere; }
 .project-card-technologies { display:flex; width:100%; height:76px; flex:none; flex-wrap:wrap; align-content:center; align-items:center; justify-content:center; gap:6px; overflow:hidden; }
 .project-card-technologies .skill-badge { color:#f1f5fc; background:rgba(10,31,69,.82); border-color:rgba(147,188,255,.42); }
@@ -163,7 +163,7 @@ a:focus-visible,button:focus-visible { outline:3px solid var(--accent); outline-
  .hero-card::before { right:-230px; } .leadership-grid,.skills-grid { grid-template-columns:1fr; }
  .leadership-item,.skill-category { padding:18px; }
  .achievement-item { grid-template-columns:1fr; gap:4px; padding:14px 0; }
- .project-slide { height:430px; }
+ .project-slide { height:420px; }
  .project-preview { grid-auto-columns:calc(100% - 24px); }
  .carousel-arrow { width:40px; height:40px; min-height:40px; }
  .hero-actions,.contact-actions { width:100%; } .hero-actions>a,.contact-actions>a { flex:1 1 auto; }
