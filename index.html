@@ -21,7 +21,7 @@
                 class="brand-mark">A</span><span>AKHICIA <small>PORTFOLIO</small></span></a>
         <nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a
                 href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a
-                href="#projects">Projects</a></nav>
+                href="#projects">Projects</a><a href="#achievements">Achievements</a></nav>
         <button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Switch color theme"><span
                 class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Light mode</span></button>
     </header>
@@ -175,22 +175,30 @@
             </div>
 
 
-            <!-- 5. Projects & Achievements Bento -->
+        </div>
 
-            <div class="bento-card projects-card" id="projects">
-                <div class="card-tag">Portfolio & Milestones</div>
-                <h2 class="card-title">Projects & Achievements</h2>
-
-                <div class="projects-grid">
-                    <template data-include="sections/projects.html"></template>
-                    <template data-include="sections/achievements.html"></template>
-                </div>
-
+        <section class="portfolio-section" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <div class="card-tag">Selected Work</div>
+                <h2 class="card-title" id="projects-title">Projects</h2>
             </div>
+            <div class="projects-grid">
+                <template data-include="sections/projects.html"></template>
+            </div>
+        </section>
 
+        <section class="portfolio-section" id="achievements" aria-labelledby="achievements-title">
+            <div class="section-heading">
+                <div class="card-tag">Recognition & Milestones</div>
+                <h2 class="card-title" id="achievements-title">Achievements</h2>
+            </div>
+            <div class="achievements-grid">
+                <template data-include="sections/achievements.html"></template>
+            </div>
+        </section>
 
-
-            <!-- 6. Contact & Footer Bento -->
+        <div class="bento-grid">
+            <!-- Contact & Footer Bento -->
 
             <div class="bento-card contact-card" id="contact">
                 <div class="card-tag">Get In Touch</div>
