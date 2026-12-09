@@ -18,4 +18,5 @@ async function loadSection(template) {
     }
 }
 
-document.querySelectorAll("template[data-include]").forEach(loadSection);
+Promise.all(Array.from(document.querySelectorAll("template[data-include]"), loadSection))
+    .then(() => document.dispatchEvent(new Event("portfolio:sections-loaded")));

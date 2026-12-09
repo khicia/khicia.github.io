@@ -8,7 +8,9 @@ fragments under `sections/`:
 - `sections/achievements.html` contains achievements and recognitions.
 - `sections/experience.html` contains leadership and extracurricular entries.
 
-The fragments are inserted into the page by `js/sections.js`. Run the site
-through a local web server when developing, since browsers do not allow
+`js/sections.js` inserts the fragments into the page. Projects are presented
+in a carousel; each project’s full details open in a side drawer.
+
+Run the site through a local web server when developing, since browsers do not allow
 `fetch()` to load these files from a `file://` URL. GitHub Pages serves the
 files over HTTP automatically.
