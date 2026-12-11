@@ -1,255 +1,181 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-
-<html lang="en" data-theme="dark">
+<html lang="en" data-bs-theme="dark">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Akhicia Mae C. Torreliza | Portfolio</title>
+    <meta name="description" content="IT student at the Polytechnic University of the Philippines building AI, mobile, and web projects.">
 
-    <link rel="stylesheet" href="css/styles.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 
+    <!-- Bootstrap + Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link href="css/styles.css" rel="stylesheet">
 </head>
 
 <body>
-    <header class="site-header">
-        <a class="brand" href="#home" aria-label="Akhicia portfolio home"><span
-                class="brand-mark">A</span><span>AKHICIA <small>PORTFOLIO</small></span></a>
-        <nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a
-                href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a
-                href="#projects">Projects</a><a href="#achievements">Achievements</a></nav>
-        <button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Switch color theme"><span
-                class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Light mode</span></button>
-    </header>
 
-    <div class="portfolio-container">
+    <!-- ================= HEADER ================= -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <span class="logo">A</span> Akhicia
+            </a>
 
-        <div class="bento-grid">
-
-
-
-            <!-- 1. Hero Section -->
-
-            <div class="bento-card hero-card" id="home">
-                <div class="hero-badge">Looking for Internship</div>
-                <h1 class="hero-name">Akhicia Mae C. Torreliza</h1>
-                <p class="hero-headline">Polytechnic University of the Philippines</p>
-                <p class="hero-tagline">"Updates are underway: Fixing UI"</p>
-
-
-
-                <div class="hero-actions">
-                    <a href="#projects" class="btn-primary">View Projects</a>
-                    <a href="mailto:calangiakhicia@gmail.com" class="btn-secondary">Let's Connect</a>
+            <div class="d-flex align-items-center gap-2 order-lg-last">
+                <div class="theme-switch" role="group" aria-label="Color theme">
+                    <button type="button" data-theme="light" aria-label="Light mode"><i class="bi bi-sun"></i></button>
+                    <button type="button" data-theme="dark" aria-label="Dark mode"><i class="bi bi-moon-stars"></i></button>
                 </div>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+                    <i class="bi bi-list fs-2"></i>
+                </button>
             </div>
 
-            <!-- 2. About Me Bento -->
-            <div class="bento-card about-card" id="about">
-                <div class="card-tag">Focus & Passions</div>
-                <h2 class="card-title">About Me</h2>
-                <p>BSIT student passionate about building intelligent systems, modern mobile/web solutions, and robust
-                    network infrastructures.</p>
-                <div class="passions-grid">
-                    <span class="passion-chip">AI & Machine Learning</span>
-                    <span class="passion-chip">Computer Vision</span>
-                    <span class="passion-chip">Mobile Development</span>
-                    <span class="passion-chip">Web Development</span>
-                    <span class="passion-chip">Networking</span>
-                </div>
+            <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+                <ul class="navbar-nav nav-pill">
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#leadership">Leadership</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#credentials">Credentials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
             </div>
-
-
-            <!-- 2b. Academic Timeline Bento -->
-
-            <div class="bento-card education-card" id="education">
-                <div class="card-tag">Academic Timeline</div>
-                <h2 class="card-title">Education</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2023 – Present</span>
-                            <h3>Bachelor of Science in Information Technology</h3>
-                            <p>Polytechnic University of the Philippines Sto. Tomas Campus</p>
-                        </div>
-                    </div>
-
-
-
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2021 – 2023</span>
-                            <h3>TVL-ICT: Computer System Servicing</h3>
-                            <p>Tanauan Institute Inc.</p>
-                        </div>
-                    </div>
-
-
-
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2017 – 2021</span>
-                            <h3>Junior High School</h3>
-                            <p>Sta. Anastacia San Rafael National High School</p>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">2010 – 2017</span>
-                            <h3>Elementary Education</h3>
-                            <p>Turbina Elementary School</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-
-            <!-- 3. Leadership Bento -->
-            <div class="bento-card leadership-card" id="experience">
-                <div class="card-tag">Experience & Governance</div>
-                <h2 class="card-title">Leadership & Extracurriculars</h2>
-                <div class="leadership-grid">
-                    <template data-include="sections/experience.html"></template>
-                </div>
-            </div>
-
-
-
-            <!-- 4. Skills Bento -->
-
-            <div class="bento-card skills-card" id="skills">
-                <div class="card-tag">Expertise & Stack</div>
-                <h2 class="card-title">Skills & Tooling</h2>
-
-
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <h3>Programming Languages</h3>
-                        <div class="skill-chips">
-                            <span class="skill-badge">Python</span>
-                            <span class="skill-badge">Java</span>
-                            <span class="skill-badge">JavaScript</span>
-                            <span class="skill-badge">SQL</span>
-                        </div>
-                    </div>
-
-
-
-                    <div class="skill-category">
-                        <h3>AI & Machine Learning</h3>
-                        <div class="skill-chips">
-                            <span class="skill-badge">YOLOv8s</span>
-                            <span class="skill-badge">PyTorch</span>
-                            <span class="skill-badge">OpenCV</span>
-                            <span class="skill-badge">CNNs</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Cloud & Networking</h3>
-                        <div class="skill-chips">
-                            <span class="skill-badge">AWS Cloud Essentials</span>
-                            <span class="skill-badge">Cisco Networking</span>
-                            <span class="skill-badge">Git / GitHub</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h3>Design & Prototyping</h3>
-                        <div class="skill-chips">
-                            <span class="skill-badge">Figma</span>
-                            <span class="skill-badge">Canva</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
         </div>
+    </nav>
 
-        <section class="portfolio-section" id="projects" aria-labelledby="projects-title">
-            <div class="section-heading">
-                <div class="card-tag">Selected Work</div>
-                <h2 class="card-title" id="projects-title">Projects</h2>
+    <main>
+
+        <!-- ================= PAGE: HOME ================= -->
+        <section class="page" id="page-home">
+            <div class="container text-center hero">
+                <span class="status"><span class="status-dot"></span>Open to internships</span>
+                <h1 class="display-title">
+                    Building apps that solve<br>
+                    everyday problems with <span class="ai-box">AI</span>
+                </h1>
+                <p class="lead-text mx-auto">
+                    IT student at the Polytechnic University of the Philippines and Board of Director of its
+                    Computer Society. I build mobile apps, websites, and AI tools people can actually use.
+                </p>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <a href="#projects" class="btn btn-glow">View projects</a>
+                    <a href="#contact" class="btn btn-soft">Get in touch</a>
+                </div>
             </div>
-            <div class="projects-carousel-container">
-                <template data-include="sections/projects.html"></template>
+
+            <div class="container">
+                <div class="row g-4 mt-2" id="overviewList"></div>
+
+                <div class="now-strip mt-4">
+                    <span class="eyebrow mb-0">Now</span>
+                    <div class="d-flex flex-wrap gap-4" id="nowList"></div>
+                </div>
+
+                <div class="text-center py-5">
+                    <p class="text-muted-soft small mb-3">Tools I work with</p>
+                    <div class="d-flex flex-wrap justify-content-center gap-4" id="toolList"></div>
+                </div>
             </div>
         </section>
 
-        <section class="portfolio-section" id="achievements" aria-labelledby="achievements-title">
-            <div class="section-heading">
-                <div class="card-tag">Recognition & Milestones</div>
-                <h2 class="card-title" id="achievements-title">Achievements</h2>
+        <!-- ================= PAGE: PROJECTS ================= -->
+        <section class="page" id="page-projects">
+            <div class="container text-center page-intro">
+                <p class="eyebrow">Projects</p>
+                <h2 class="page-title">Things I’ve built</h2>
+                <p class="text-muted-soft" id="projectCount"></p>
             </div>
-            <div class="achievements-grid">
-                <template data-include="sections/achievements.html"></template>
+
+            <div class="project-stage" id="projectStage"></div>
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mt-4">
+                <button class="arrow" type="button" id="projectPrev" aria-label="Previous project"><i class="bi bi-chevron-left"></i></button>
+                <div class="dots" id="projectDots"></div>
+                <button class="arrow" type="button" id="projectNext" aria-label="Next project"><i class="bi bi-chevron-right"></i></button>
+            </div>
+            <p class="text-center text-dim small mt-3"><i class="bi bi-arrow-repeat me-1"></i>Loops back to the first project</p>
+        </section>
+
+        <!-- ================= PAGE: EDUCATION ================= -->
+        <section class="page" id="page-education">
+            <div class="container text-center page-intro">
+                <p class="eyebrow">Education</p>
+                <h2 class="page-title">My academic path</h2>
+                <p class="text-muted-soft">From fixing computers in senior high to building AI apps in college.</p>
+            </div>
+            <div class="container">
+                <div id="currentSchool"></div>
+                <div class="row g-4 mt-1" id="schoolList"></div>
             </div>
         </section>
 
-        <div class="bento-grid">
-            <!-- Contact & Footer Bento -->
+        <!-- ================= PAGE: LEADERSHIP ================= -->
+        <section class="page" id="page-leadership">
+            <div class="container text-center page-intro">
+                <p class="eyebrow">Leadership</p>
+                <h2 class="page-title">Roles I’ve held</h2>
+                <p class="text-muted-soft" id="roleCount"></p>
+            </div>
+            <div class="container">
+                <div class="timeline" id="yearList"></div>
+                <div class="role-track mt-4" id="roleTrack"></div>
 
-            <div class="bento-card contact-card" id="contact">
-                <div class="card-tag">Get In Touch</div>
-                <h2 class="card-title">Let's Connect</h2>
-                <p class="contact-description">Whether you want to collaborate on an AI project, discuss tech
-                    leadership, or just say hello—my inbox is always open!</p>
-
-
-
-                <div class="contact-actions">
-                    <a href="mailto:calangiakhicia@gmail.com" class="btn-primary">Email Me</a>
-                    <a href="#" class="btn-secondary"> Download Resume</a>
-                    <a href="https://linkedin.com" target="_blank" class="btn-secondary">LinkedIn ↗</a>
-                    <a href="https://github.com" target="_blank" class="btn-secondary">GitHub ↗</a>
+                <div class="d-flex justify-content-center align-items-center gap-3 mt-4">
+                    <button class="arrow" type="button" id="rolePrev" aria-label="Previous role"><i class="bi bi-chevron-left"></i></button>
+                    <div class="dots" id="roleDots"></div>
+                    <button class="arrow" type="button" id="roleNext" aria-label="Next role"><i class="bi bi-chevron-right"></i></button>
                 </div>
+                <p class="text-center text-dim small mt-3">Pick a year to see the roles held that year. Each carousel loops.</p>
+            </div>
+        </section>
 
+        <!-- ================= PAGE: CREDENTIALS ================= -->
+        <section class="page" id="page-credentials">
+            <div class="container text-center page-intro">
+                <p class="eyebrow">Credentials</p>
+                <h2 class="page-title">Awards, trainings &amp; certificates</h2>
+                <p class="text-muted-soft" id="credentialCount"></p>
+                <div class="filter-pill mt-4" id="filterList"></div>
+            </div>
+            <div class="container">
+                <div class="row g-4" id="credentialList"></div>
+            </div>
+        </section>
 
-
-                <div class="portfolio-footer">
-                    <p>© 2026 Akhicia Mae C. Torreliza <span>Designed with intention · Built with curiosity.</span></p>
+        <!-- ================= CONTACT (shown on every page) ================= -->
+        <section class="container contact" id="contact">
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-4">
+                <div>
+                    <p class="eyebrow">Contact</p>
+                    <h2 class="h1 mb-2">Let’s work together</h2>
+                    <p class="text-muted-soft mb-0">Open to internships and student tech collaborations.</p>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-soft" href="mailto:calangiakhicia@gmail.com"><i class="bi bi-envelope me-2"></i>calangiakhicia@gmail.com</a>
+                    <a class="btn btn-soft" href="https://github.com/khicia" target="_blank" rel="noopener"><i class="bi bi-github me-2"></i>GitHub</a>
+                    <a class="btn btn-soft" href="https://linkedin.com" target="_blank" rel="noopener"><i class="bi bi-linkedin me-2"></i>LinkedIn</a>
                 </div>
             </div>
+        </section>
+    </main>
 
-        </div>
+    <footer class="container footer d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <a class="d-flex align-items-center gap-2 text-decoration-none fw-semibold text-body" href="#home">
+            <span class="logo">A</span> Akhicia
+        </a>
+        <span class="small text-dim">© 2026 Akhicia Mae C. Torreliza · Polytechnic University of the Philippines, Sto. Tomas</span>
+    </footer>
 
-    </div>
-
-    <script src="js/sections.js" defer></script>
-    <script src="js/projects-carousel.js" defer></script>
-
-    <script>
-        function setTheme(theme) {
-            document.documentElement.setAttribute('data-theme', theme);
-            const button = document.querySelector('.theme-toggle');
-            const isDark = theme === 'dark';
-            button.querySelector('.theme-icon').textContent = isDark ? '☼' : '☾';
-            button.querySelector('.theme-label').textContent = isDark ? 'Light mode' : 'Dark mode';
-            button.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
-            try { localStorage.setItem('portfolio-theme', theme); } catch (e) { }
-        }
-        function toggleTheme() {
-            const current = document.documentElement.getAttribute('data-theme') || 'dark';
-            setTheme(current === 'dark' ? 'light' : 'dark');
-        }
-        (function () {
-            let saved = null;
-            try { saved = localStorage.getItem('portfolio-theme'); } catch (e) { }
-            setTheme(saved === 'light' ? 'light' : 'dark');
-        })();
-    </script>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

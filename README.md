@@ -1,18 +1,9 @@
-Hi!
 # Portfolio
 
-`index.html` contains the page layout, while longer content is kept in HTML
-fragments under `sections/`:
+A portfolio built with Bootstrap 5 and Bootstrap Icons. It has five pages (Home, Projects, Education, Leadership, Credentials) inside one HTML file; the menu shows one page at a time.
 
-- `sections/projects.html` contains project entries.
-- `sections/achievements.html` contains achievements and recognitions.
-- `sections/experience.html` contains leadership and extracurricular entries.
+- `index.html`: the layout of every page
+- `css/styles.css`: colors for dark and light mode, fonts, and a few custom styles on top of Bootstrap
+- `script.js`: all the content as plain lists (projects, schools, roles, credentials), plus the carousels, filters, and light/dark switch
 
-`js/sections.js` inserts the fragments into the page. Projects are presented
-as a horizontal bento-card carousel with website previews, aligned titles and
-technology stacks, arrows, and indicators. Each project’s full details open in
-a side drawer.
-
-Run the site through a local web server when developing, since browsers do not allow
-`fetch()` to load these files from a `file://` URL. GitHub Pages serves the
-files over HTTP automatically.
+To update the content, edit the lists at the top of `script.js`. You can open `index.html` directly in a browser; no server is needed.
